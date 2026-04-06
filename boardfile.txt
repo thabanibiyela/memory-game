@@ -1,0 +1,4 @@
+2;2;7;com.oop.memorygame.gameobjects.LatinTile
+2;1;7;com.oop.memorygame.gameobjects.LatinTile
+1;1;3;com.oop.memorygame.gameobjects.LatinTile
+1;2;3;com.oop.memorygame.gameobjects.LatinTile

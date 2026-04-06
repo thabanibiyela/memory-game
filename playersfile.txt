@@ -1,0 +1,8 @@
+Bani;2200000;password
+Martin;400;password4
+Zaid;600;password3
+thomas;0;thomas
+john;9;password
+alandra;0;alandra
+lisa;9;password
+Lara;0;password
